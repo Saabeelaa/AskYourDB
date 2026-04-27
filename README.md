@@ -3,7 +3,6 @@
 **AskYourDB** is an intelligent conversational assistant that allows non-technical users to query a SQLite database using natural language.  
 It automatically generates SQL queries, executes them safely, displays results as tables, generates relevant charts (bar, line, pie), and provides business-friendly explanations in French.
 
-> This project was developed as part of an internship at **Tasmim Web** (Casablanca, Morocco) and achieved **100% syntactic and semantic success** on a test suite of 12 questions across 6 difficulty levels.
 
 ---
 
